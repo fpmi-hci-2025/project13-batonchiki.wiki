@@ -55,4 +55,4 @@
 ---
 
 # ER-диаграмма
-<img width="421" height="487" alt="image" src="https://github.com/user-attachments/assets/a375c26f-d34c-4ad3-b0c5-f3904cda9f3b" />
+<img width="1552" height="1229" alt="ER" src="https://github.com/user-attachments/assets/e623e852-3785-44ad-8d16-cfebdeef7102" />
