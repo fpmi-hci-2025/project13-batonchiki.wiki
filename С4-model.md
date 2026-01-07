@@ -1,17 +1,17 @@
 # C4 Model — System Context
-<img width="927" height="514" alt="c4_1" src="https://github.com/user-attachments/assets/38ce5cc8-b07b-4168-858e-eaeea00c25b2" />
+<img width="559" height="353" alt="image" src="https://github.com/user-attachments/assets/95d21233-83c9-4ae5-bff8-4e28ec3d4093" />
 
 ---
 
 # C4 Model — Containers
-<img width="1617" height="1051" alt="c4_2" src="https://github.com/user-attachments/assets/e916dd11-79d1-472b-9a18-24b6e72861b1" />
+<img width="1580" height="652" alt="image" src="https://github.com/user-attachments/assets/ef9369c5-b333-4860-ad4f-e9d254b410d7" />
 
 ---
 
 # C4 Model — Components
-<img width="1534" height="617" alt="c4_3" src="https://github.com/user-attachments/assets/7243719f-086d-4099-8d42-4dcb5c031958" />
+<img width="1382" height="215" alt="image" src="https://github.com/user-attachments/assets/24ac0443-e3f5-4357-ab00-b52e238ff5c0" />
 
 ---
 
 # C4 Model — Dynamic / User Flow
-<img width="1881" height="392" alt="c4_4" src="https://github.com/user-attachments/assets/86f2c8ad-b4e9-4b34-840b-cfb8a27f2e04" />
+<img width="1582" height="398" alt="image" src="https://github.com/user-attachments/assets/53a277d5-d8bd-43db-93ee-4ab054eb3245" />
